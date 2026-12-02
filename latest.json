@@ -1,31 +1,31 @@
 {
-  "tag_name": "v1.3.28",
-  "body": "إصلاح المصحف لقارئ الشاشة، أصوات فتح وتقليب جديدة، مقاطع صوتية جديدة للتذكيرات وإشعار التحديث.\nsha256: ceb96559f5952803a9def14ef4a8b56c84d65175c7d01f6ece0a106fc1f665e9",
+  "tag_name": "v1.3.33",
+  "body": "إصلاحات المصحف لقارئ الشاشة: الانتقال بعد آخر آية، والرجوع لآخر آية، والتركيز السريع على رقم الصفحة، وتقليب الإصبعين أسرع. استعادة التركيز عند الرجوع. نطق القيمة في القوائم المنسدلة. «ماذا ستقرأ في صلواتك اليوم» مع «اقتراح من المصحف». تصدير سجل الآيات المشهورة (الآيات المضافة من المصحف) PDF وWord ونص.",
   "assets": [
     {
-      "name": "dalil-1.3.28.apk.part00",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.28/dalil-1.3.28.apk.part00",
+      "name": "dalil-1.3.33.apk.part00",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.33/dalil-1.3.33.apk.part00",
       "size": 17900000
     },
     {
-      "name": "dalil-1.3.28.apk.part01",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.28/dalil-1.3.28.apk.part01",
+      "name": "dalil-1.3.33.apk.part01",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.33/dalil-1.3.33.apk.part01",
       "size": 17900000
     },
     {
-      "name": "dalil-1.3.28.apk.part02",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.28/dalil-1.3.28.apk.part02",
+      "name": "dalil-1.3.33.apk.part02",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.33/dalil-1.3.33.apk.part02",
       "size": 17900000
     },
     {
-      "name": "dalil-1.3.28.apk.part03",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.28/dalil-1.3.28.apk.part03",
+      "name": "dalil-1.3.33.apk.part03",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.33/dalil-1.3.33.apk.part03",
       "size": 17900000
     },
     {
-      "name": "dalil-1.3.28.apk.part04",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.28/dalil-1.3.28.apk.part04",
-      "size": 7562418
+      "name": "dalil-1.3.33.apk.part04",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.33/dalil-1.3.33.apk.part04",
+      "size": 7566582
     }
   ]
 }
