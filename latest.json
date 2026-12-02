@@ -1,31 +1,31 @@
 {
-  "tag_name": "v1.3.53",
-  "body": "1. أصبح إشعار الختمة يذكر نوعها: للتدبر أو للمراجعة أو للحفظ أو للاستماع أو المرتلة أو للتجويد\n2. أُزيلت عبارة «بصوت اصطناعي» من عرض التسجيلات نهائيًّا",
+  "tag_name": "v1.3.56",
+  "body": "1. أصبحت كل إشعارات التطبيق بصوت واحد جديد فخم دافئ\n2. إشعار التحديث بنبرة فخمة تليق بإمام وخطيب\n3. إشعار الختمة يذكر نوعها: للتدبر أو للمراجعة أو للحفظ أو للاستماع أو المرتلة أو للتجويد\n4. عاد المصحف المرقم إلى حالته الأصلية السريعة، وهو الأساسي، والمصحف القديم متاح للاختيار\n5. أصبح السحب يمينًا وشمالًا يقلب بالوحدة المختارة: ربعًا ربعًا أو حزبًا حزبًا أو جزءًا جزءًا أو صفحة صفحة",
   "assets": [
     {
-      "name": "dalil-1.3.53.apk.part00",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.53/dalil-1.3.53.apk.part00",
+      "name": "dalil-1.3.56.apk.part00",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.56/dalil-1.3.56.apk.part00",
       "size": 18769510
     },
     {
-      "name": "dalil-1.3.53.apk.part01",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.53/dalil-1.3.53.apk.part01",
+      "name": "dalil-1.3.56.apk.part01",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.56/dalil-1.3.56.apk.part01",
       "size": 18769510
     },
     {
-      "name": "dalil-1.3.53.apk.part02",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.53/dalil-1.3.53.apk.part02",
+      "name": "dalil-1.3.56.apk.part02",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.56/dalil-1.3.56.apk.part02",
       "size": 18769510
     },
     {
-      "name": "dalil-1.3.53.apk.part03",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.53/dalil-1.3.53.apk.part03",
+      "name": "dalil-1.3.56.apk.part03",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.56/dalil-1.3.56.apk.part03",
       "size": 18769510
     },
     {
-      "name": "dalil-1.3.53.apk.part04",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.53/dalil-1.3.53.apk.part04",
-      "size": 10566344
+      "name": "dalil-1.3.56.apk.part04",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.56/dalil-1.3.56.apk.part04",
+      "size": 9943654
     }
   ]
 }
