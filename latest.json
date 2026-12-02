@@ -1,31 +1,31 @@
 {
-  "tag_name": "v1.3.23",
-  "body": "أصوات المصحف الجديدة (فتح وإغلاق وتقليب) بمفاتيح منفصلة، إعدادات علامات الوقف في المصحف، تقسيم المصحف حسب العلامات لقارئ الشاشة، سؤال أول تشغيل لأهل البصيرة، مفاتيح أصوات الترحيب والمعالج، أزرار موسيقى المسابقة، وإصلاح الخدمة الدائمة للإشعارات الفورية.\nsha256: d84c99e6a4ef47a33de194fd76eb8d18c6da299658c5b8b6812327af2828060c",
+  "tag_name": "v1.3.25",
+  "body": "تحديث 1.3.25\nsha256: 178dd69b9b7b2ed3f0c1087167d4159b2eb0c0f164a2633184ee275863ac6fa0",
   "assets": [
     {
-      "name": "dalil-1.3.23.apk.part00",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.23/dalil-1.3.23.apk.part00",
+      "name": "dalil-1.3.25.apk.part00",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.25/dalil-1.3.25.apk.part00",
       "size": 17900000
     },
     {
-      "name": "dalil-1.3.23.apk.part01",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.23/dalil-1.3.23.apk.part01",
+      "name": "dalil-1.3.25.apk.part01",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.25/dalil-1.3.25.apk.part01",
       "size": 17900000
     },
     {
-      "name": "dalil-1.3.23.apk.part02",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.23/dalil-1.3.23.apk.part02",
+      "name": "dalil-1.3.25.apk.part02",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.25/dalil-1.3.25.apk.part02",
       "size": 17900000
     },
     {
-      "name": "dalil-1.3.23.apk.part03",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.23/dalil-1.3.23.apk.part03",
+      "name": "dalil-1.3.25.apk.part03",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.25/dalil-1.3.25.apk.part03",
       "size": 17900000
     },
     {
-      "name": "dalil-1.3.23.apk.part04",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.23/dalil-1.3.23.apk.part04",
-      "size": 7218330
+      "name": "dalil-1.3.25.apk.part04",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.25/dalil-1.3.25.apk.part04",
+      "size": 7232854
     }
   ]
 }
