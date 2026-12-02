@@ -1,31 +1,31 @@
 {
-  "tag_name": "v1.3.25",
-  "body": "تحديث 1.3.25\nsha256: 178dd69b9b7b2ed3f0c1087167d4159b2eb0c0f164a2633184ee275863ac6fa0",
+  "tag_name": "v1.3.26",
+  "body": "تحديث 1.3.26\nsha256: a18c1df1c2e49c31b1c21199d5199353440cafb02057f15fdb061bc7ca61e9d8",
   "assets": [
     {
-      "name": "dalil-1.3.25.apk.part00",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.25/dalil-1.3.25.apk.part00",
+      "name": "dalil-1.3.26.apk.part00",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.26/dalil-1.3.26.apk.part00",
       "size": 17900000
     },
     {
-      "name": "dalil-1.3.25.apk.part01",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.25/dalil-1.3.25.apk.part01",
+      "name": "dalil-1.3.26.apk.part01",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.26/dalil-1.3.26.apk.part01",
       "size": 17900000
     },
     {
-      "name": "dalil-1.3.25.apk.part02",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.25/dalil-1.3.25.apk.part02",
+      "name": "dalil-1.3.26.apk.part02",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.26/dalil-1.3.26.apk.part02",
       "size": 17900000
     },
     {
-      "name": "dalil-1.3.25.apk.part03",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.25/dalil-1.3.25.apk.part03",
+      "name": "dalil-1.3.26.apk.part03",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.26/dalil-1.3.26.apk.part03",
       "size": 17900000
     },
     {
-      "name": "dalil-1.3.25.apk.part04",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.25/dalil-1.3.25.apk.part04",
-      "size": 7232854
+      "name": "dalil-1.3.26.apk.part04",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.26/dalil-1.3.26.apk.part04",
+      "size": 7337434
     }
   ]
 }
