@@ -1,31 +1,31 @@
 {
-  "tag_name": "v1.3.57",
-  "body": "١. مصحف جديد على طريقة المصحف المرقّم: شاشة قراءة نقية بلا أي أزرار.\n٢. التقليب بالسحب: من اليمين إلى اليسار للصفحة التالية، ومن اليسار إلى اليمين للسابقة.\n٣. تقسيم الصفحة بحسب علامات الوقف، كل مقطع عنصر مستقل لقارئ الشاشة.\n٤. الصفحة والربع والحزب والجزء والسورة، كل منها يتحرك بوحدته، ويقف التركيز عند أول الوحدة.\n٥. تفعيل الآية يفتح قائمة: تحديد، مفضلة، مشاركة نصًّا أو صورة أو PDF.\n٦. خط المصحف أميري قرآن بترخيص مفتوح.\n٧. حُذف المصحف العادي وكل الأزرار الزائدة من شاشة المصحف.\n٨. لم تُجرَّب على جهاز بعد.",
+  "tag_name": "v1.3.58",
+  "body": "١. إصلاح حركة الربع والحزب والجزء والسورة في المصحف: كل منها يتحرك بوحدته لا بالصفحات.\n٢. عند الرجوع إلى الوحدة السابقة يقف التركيز عند آخر آية فيها.\n٣. يشمل كل ما في 1.3.57.\n٤. لم تُجرَّب على جهاز بعد.",
   "assets": [
     {
-      "name": "dalil-1.3.57.apk.part00",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.57/dalil-1.3.57.apk.part00",
+      "name": "dalil-1.3.58.apk.part00",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.58/dalil-1.3.58.apk.part00",
       "size": 18769510
     },
     {
-      "name": "dalil-1.3.57.apk.part01",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.57/dalil-1.3.57.apk.part01",
+      "name": "dalil-1.3.58.apk.part01",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.58/dalil-1.3.58.apk.part01",
       "size": 18769510
     },
     {
-      "name": "dalil-1.3.57.apk.part02",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.57/dalil-1.3.57.apk.part02",
+      "name": "dalil-1.3.58.apk.part02",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.58/dalil-1.3.58.apk.part02",
       "size": 18769510
     },
     {
-      "name": "dalil-1.3.57.apk.part03",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.57/dalil-1.3.57.apk.part03",
+      "name": "dalil-1.3.58.apk.part03",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.58/dalil-1.3.58.apk.part03",
       "size": 18769510
     },
     {
-      "name": "dalil-1.3.57.apk.part04",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.57/dalil-1.3.57.apk.part04",
-      "size": 10020576
+      "name": "dalil-1.3.58.apk.part04",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.58/dalil-1.3.58.apk.part04",
+      "size": 10021164
     }
   ]
 }
