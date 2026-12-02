@@ -1,31 +1,31 @@
 {
-  "tag_name": "v1.3.39",
-  "body": "آلية تقليب جديدة للمصحف بقارئ الشاشة: الصفحة التالية بسحب من الشمال إلى اليمين.",
+  "tag_name": "v1.3.40",
+  "body": "تسريع قلب صفحات المصحف وتسهيل الرجوع بقارئ الشاشة.",
   "assets": [
     {
-      "name": "dalil-1.3.39.apk.part00",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.39/dalil-1.3.39.apk.part00",
+      "name": "dalil-1.3.40.apk.part00",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.40/dalil-1.3.40.apk.part00",
       "size": 17900000
     },
     {
-      "name": "dalil-1.3.39.apk.part01",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.39/dalil-1.3.39.apk.part01",
+      "name": "dalil-1.3.40.apk.part01",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.40/dalil-1.3.40.apk.part01",
       "size": 17900000
     },
     {
-      "name": "dalil-1.3.39.apk.part02",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.39/dalil-1.3.39.apk.part02",
+      "name": "dalil-1.3.40.apk.part02",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.40/dalil-1.3.40.apk.part02",
       "size": 17900000
     },
     {
-      "name": "dalil-1.3.39.apk.part03",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.39/dalil-1.3.39.apk.part03",
+      "name": "dalil-1.3.40.apk.part03",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.40/dalil-1.3.40.apk.part03",
       "size": 17900000
     },
     {
-      "name": "dalil-1.3.39.apk.part04",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.39/dalil-1.3.39.apk.part04",
-      "size": 7571058
+      "name": "dalil-1.3.40.apk.part04",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.40/dalil-1.3.40.apk.part04",
+      "size": 7571510
     }
   ]
 }
