@@ -1,31 +1,31 @@
 {
-  "tag_name": "v1.3.20",
-  "body": "نغمات اختيارات أقوى، موسيقى أقصر وأهدأ بين الأسئلة، إزالة جملة الجمهور وقف، 85 سؤالًا جديدًا، تشكيل الإشعارات. الأسئلة الجديدة بلا صوت بعد.\nsha256: 762cc133fa4862ed2107d223f7159401f06ab7bd650d7e566eed0cea785fba45",
+  "tag_name": "v1.3.21",
+  "body": "تشكيل أسرع وقاموس تصحيح، أزرار الإشعارات (حفظ، مشاركة، فتح المنشور، احتفاظ)، تذكيرات الاجتماعات، مفضلتي بأنواعها، خيارات المصحف للربع والصفحة والجزء، اختصارات الشاشة الرئيسية، إصلاح وقفات قارئ الشاشة، وأسئلة جديدة.\nsha256: b105b2eec1e2c0e0b23de10d788f6ed8d38834658d4a99ee210059e785f11579",
   "assets": [
     {
-      "name": "dalil-1.3.20.apk.part00",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.20/dalil-1.3.20.apk.part00",
+      "name": "dalil-1.3.21.apk.part00",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.21/dalil-1.3.21.apk.part00",
       "size": 17900000
     },
     {
-      "name": "dalil-1.3.20.apk.part01",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.20/dalil-1.3.20.apk.part01",
+      "name": "dalil-1.3.21.apk.part01",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.21/dalil-1.3.21.apk.part01",
       "size": 17900000
     },
     {
-      "name": "dalil-1.3.20.apk.part02",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.20/dalil-1.3.20.apk.part02",
+      "name": "dalil-1.3.21.apk.part02",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.21/dalil-1.3.21.apk.part02",
       "size": 17900000
     },
     {
-      "name": "dalil-1.3.20.apk.part03",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.20/dalil-1.3.20.apk.part03",
+      "name": "dalil-1.3.21.apk.part03",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.21/dalil-1.3.21.apk.part03",
       "size": 17900000
     },
     {
-      "name": "dalil-1.3.20.apk.part04",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.20/dalil-1.3.20.apk.part04",
-      "size": 7226754
+      "name": "dalil-1.3.21.apk.part04",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.21/dalil-1.3.21.apk.part04",
+      "size": 7237704
     }
   ]
 }
