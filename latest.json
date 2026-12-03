@@ -1,36 +1,36 @@
 {
-  "tag_name": "v1.3.87",
-  "body": "رجوع تتر شاشة البدء + تخفيف التصفيق.",
+  "tag_name": "v1.3.88",
+  "body": "رجوع التتر الشهير + أصوات جاهزة من النت + تخفيف التصفيق + إصلاح موسيقى التقرير.",
   "assets": [
     {
-      "name": "dalil-1.3.87.apk.part00",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.87/dalil-1.3.87.apk.part00",
-      "size": 18258655
+      "name": "dalil-1.3.88.apk.part00",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.88/dalil-1.3.88.apk.part00",
+      "size": 18324668
     },
     {
-      "name": "dalil-1.3.87.apk.part01",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.87/dalil-1.3.87.apk.part01",
-      "size": 18258655
+      "name": "dalil-1.3.88.apk.part01",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.88/dalil-1.3.88.apk.part01",
+      "size": 18324668
     },
     {
-      "name": "dalil-1.3.87.apk.part02",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.87/dalil-1.3.87.apk.part02",
-      "size": 18258655
+      "name": "dalil-1.3.88.apk.part02",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.88/dalil-1.3.88.apk.part02",
+      "size": 18324668
     },
     {
-      "name": "dalil-1.3.87.apk.part03",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.87/dalil-1.3.87.apk.part03",
-      "size": 18258655
+      "name": "dalil-1.3.88.apk.part03",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.88/dalil-1.3.88.apk.part03",
+      "size": 18324668
     },
     {
-      "name": "dalil-1.3.87.apk.part04",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.87/dalil-1.3.87.apk.part04",
-      "size": 18258655
+      "name": "dalil-1.3.88.apk.part04",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.88/dalil-1.3.88.apk.part04",
+      "size": 18324668
     },
     {
-      "name": "dalil-1.3.87.apk.part05",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.87/dalil-1.3.87.apk.part05",
-      "size": 18258659
+      "name": "dalil-1.3.88.apk.part05",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.88/dalil-1.3.88.apk.part05",
+      "size": 18324669
     }
   ]
 }
