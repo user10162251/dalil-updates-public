@@ -1,36 +1,36 @@
 {
-  "tag_name": "v1.3.85",
-  "body": "المصحف الهجين المعتمد من الشيخ.",
+  "tag_name": "v1.3.86",
+  "body": "تركيب 3 مقاطع أعيد تسجيلها بصوت علجيبة (مدينةِ سفاجا بالكسر، جملة الترحيب البديلة، اسم الأب مفردًا).",
   "assets": [
     {
-      "name": "dalil-1.3.85.apk.part00",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.85/dalil-1.3.85.apk.part00",
-      "size": 18252489
+      "name": "dalil-1.3.86.apk.part00",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.86/dalil-1.3.86.apk.part00",
+      "size": 18258685
     },
     {
-      "name": "dalil-1.3.85.apk.part01",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.85/dalil-1.3.85.apk.part01",
-      "size": 18252489
+      "name": "dalil-1.3.86.apk.part01",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.86/dalil-1.3.86.apk.part01",
+      "size": 18258685
     },
     {
-      "name": "dalil-1.3.85.apk.part02",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.85/dalil-1.3.85.apk.part02",
-      "size": 18252489
+      "name": "dalil-1.3.86.apk.part02",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.86/dalil-1.3.86.apk.part02",
+      "size": 18258685
     },
     {
-      "name": "dalil-1.3.85.apk.part03",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.85/dalil-1.3.85.apk.part03",
-      "size": 18252489
+      "name": "dalil-1.3.86.apk.part03",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.86/dalil-1.3.86.apk.part03",
+      "size": 18258685
     },
     {
-      "name": "dalil-1.3.85.apk.part04",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.85/dalil-1.3.85.apk.part04",
-      "size": 18252489
+      "name": "dalil-1.3.86.apk.part04",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.86/dalil-1.3.86.apk.part04",
+      "size": 18258685
     },
     {
-      "name": "dalil-1.3.85.apk.part05",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.85/dalil-1.3.85.apk.part05",
-      "size": 18252493
+      "name": "dalil-1.3.86.apk.part05",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.86/dalil-1.3.86.apk.part05",
+      "size": 18258689
     }
   ]
 }
