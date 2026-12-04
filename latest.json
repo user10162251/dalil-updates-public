@@ -1,61 +1,61 @@
 {
-  "tag_name": "v1.4.10",
-  "body": "نداء الاسم صار «يَا شَيْخ» ثم الاسم، وإضافة دفعة جديدة من أسئلة المسابقة بصوت نور.",
+  "tag_name": "v1.4.11",
+  "body": "النداء يتنوع بين «يَا شَيْخُ» و«يَا فَضِيلَةَ الشَّيْخِ» ثم الاسم. ترحيب بالشيخ باسمه في أول المسابقة. وزيادة ثمانية وأربعين سؤالًا مسجلًا بصوت نور.",
   "assets": [
     {
-      "name": "dalil-1.4.10.apk.part00",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.10/dalil-1.4.10.apk.part00",
-      "size": 19000000
+      "name": "dalil-1.4.11.apk.part00",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.11/dalil-1.4.11.apk.part00",
+      "size": 20971520
     },
     {
-      "name": "dalil-1.4.10.apk.part01",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.10/dalil-1.4.10.apk.part01",
-      "size": 19000000
+      "name": "dalil-1.4.11.apk.part01",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.11/dalil-1.4.11.apk.part01",
+      "size": 20971520
     },
     {
-      "name": "dalil-1.4.10.apk.part02",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.10/dalil-1.4.10.apk.part02",
-      "size": 19000000
+      "name": "dalil-1.4.11.apk.part02",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.11/dalil-1.4.11.apk.part02",
+      "size": 20971520
     },
     {
-      "name": "dalil-1.4.10.apk.part03",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.10/dalil-1.4.10.apk.part03",
-      "size": 19000000
+      "name": "dalil-1.4.11.apk.part03",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.11/dalil-1.4.11.apk.part03",
+      "size": 20971520
     },
     {
-      "name": "dalil-1.4.10.apk.part04",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.10/dalil-1.4.10.apk.part04",
-      "size": 19000000
+      "name": "dalil-1.4.11.apk.part04",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.11/dalil-1.4.11.apk.part04",
+      "size": 20971520
     },
     {
-      "name": "dalil-1.4.10.apk.part05",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.10/dalil-1.4.10.apk.part05",
-      "size": 19000000
+      "name": "dalil-1.4.11.apk.part05",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.11/dalil-1.4.11.apk.part05",
+      "size": 20971520
     },
     {
-      "name": "dalil-1.4.10.apk.part06",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.10/dalil-1.4.10.apk.part06",
-      "size": 19000000
+      "name": "dalil-1.4.11.apk.part06",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.11/dalil-1.4.11.apk.part06",
+      "size": 20971520
     },
     {
-      "name": "dalil-1.4.10.apk.part07",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.10/dalil-1.4.10.apk.part07",
-      "size": 19000000
+      "name": "dalil-1.4.11.apk.part07",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.11/dalil-1.4.11.apk.part07",
+      "size": 20971520
     },
     {
-      "name": "dalil-1.4.10.apk.part08",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.10/dalil-1.4.10.apk.part08",
-      "size": 19000000
+      "name": "dalil-1.4.11.apk.part08",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.11/dalil-1.4.11.apk.part08",
+      "size": 20971520
     },
     {
-      "name": "dalil-1.4.10.apk.part09",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.10/dalil-1.4.10.apk.part09",
-      "size": 19000000
+      "name": "dalil-1.4.11.apk.part09",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.11/dalil-1.4.11.apk.part09",
+      "size": 20971520
     },
     {
-      "name": "dalil-1.4.10.apk.part10",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.10/dalil-1.4.10.apk.part10",
-      "size": 15830613
+      "name": "dalil-1.4.11.apk.part10",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.11/dalil-1.4.11.apk.part10",
+      "size": 6060144
     }
   ]
 }
