@@ -1,36 +1,36 @@
 {
-  "tag_name": "v1.3.97",
-  "body": "تحديث ١.٣.٩٧\n\n• إشعارات صوتية بصوت نور: أذان الفجر والظهر والعصر والمغرب والعشاء والجمعة، وخاطرة اليوم حول آية، والخاطرة الدعوية، وقصة اليوم، وجديد من أرشيف أئمة مصر.\n• تنبيه الجمعة: بعد نصف ساعة من الأذان تسمع نغمة هادئة نحو ١٥ ثانية بلا كلام، تنبيهًا أن الخطبة بلغت ربع ساعة.\n• من بداية الخطبة حتى نهاية الصلاة لا يصدر أي إشعار آخر.\n• لا تنبيه عند صعود المنبر ولا عند بداية الخطبة.\n• إعداد «الوقت بين الأذان الأول وبداية الخطبة» صار ١٥ دقيقة، و«مدة الخطبة» صارت ١٥ دقيقة.\n• إشعار أذان الجمعة يذكر موعد الخطبة تقديرًا.",
+  "tag_name": "v1.3.98",
+  "body": "تحديث ١.٣.٩٨\n\n• يوم الجمعة تظهر في الشاشة الرئيسية أوقات الأذان وبداية الخطبة ونهايتها مع العد التنازلي.\n• إشعار صوتي اختياري بصعود المنبر بصوت نور قبل الأذان الثاني، مطفأ حتى تفعّله من الإعدادات.\n• تنبيه نهاية الخطبة بعد نصف ساعة من الأذان، نغمة هادئة ١٥ ثانية، كما هو.",
   "assets": [
     {
-      "name": "dalil-1.3.97.apk.part00",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.97/dalil-1.3.97.apk.part00",
-      "size": 18243806
+      "name": "dalil-1.3.98.apk.part00",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.98/dalil-1.3.98.apk.part00",
+      "size": 18250347
     },
     {
-      "name": "dalil-1.3.97.apk.part01",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.97/dalil-1.3.97.apk.part01",
-      "size": 18243806
+      "name": "dalil-1.3.98.apk.part01",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.98/dalil-1.3.98.apk.part01",
+      "size": 18250347
     },
     {
-      "name": "dalil-1.3.97.apk.part02",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.97/dalil-1.3.97.apk.part02",
-      "size": 18243806
+      "name": "dalil-1.3.98.apk.part02",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.98/dalil-1.3.98.apk.part02",
+      "size": 18250347
     },
     {
-      "name": "dalil-1.3.97.apk.part03",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.97/dalil-1.3.97.apk.part03",
-      "size": 18243806
+      "name": "dalil-1.3.98.apk.part03",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.98/dalil-1.3.98.apk.part03",
+      "size": 18250347
     },
     {
-      "name": "dalil-1.3.97.apk.part04",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.97/dalil-1.3.97.apk.part04",
-      "size": 18243806
+      "name": "dalil-1.3.98.apk.part04",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.98/dalil-1.3.98.apk.part04",
+      "size": 18250347
     },
     {
-      "name": "dalil-1.3.97.apk.part05",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.97/dalil-1.3.97.apk.part05",
-      "size": 18243806
+      "name": "dalil-1.3.98.apk.part05",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.98/dalil-1.3.98.apk.part05",
+      "size": 18250342
     }
   ]
 }
