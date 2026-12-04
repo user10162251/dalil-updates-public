@@ -1,51 +1,51 @@
 {
-  "tag_name": "v1.4.2",
-  "body": "تحديث 1.4.2\n\n- الخروج من أي موقع جوه التطبيق بيرجعك للتطبيق، مش يطلّعك بره.\n- موسيقى المسابقة أعلى ومسموعة في الخلفية.\n- نغمة الاختيار بقت نغمة واحدة قصيرة.",
+  "tag_name": "v1.4.4",
+  "body": "- إشعار التحديث بقى يوصلك تلقائي بعد ما ينزل الإصدار، بدل ما كان بيتأخر ساعات.\n- إشعارات الجمعة بقت تعمل بمنبّه لكل حدث، فمش بتنقطع.\n- اختيار المدينة اتفصل عن شاشة الأذان، وأذان الفجر اتصحح.\n- رجوع من أي موقع بيرجعك جوه التطبيق، مش بيطلعك بره.",
   "assets": [
     {
-      "name": "dalil-1.4.2.apk.part00",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.2/dalil-1.4.2.apk.part00",
+      "name": "dalil-1.4.4.apk.part00",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.4/dalil-1.4.4.apk.part00",
       "size": 19000000
     },
     {
-      "name": "dalil-1.4.2.apk.part01",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.2/dalil-1.4.2.apk.part01",
+      "name": "dalil-1.4.4.apk.part01",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.4/dalil-1.4.4.apk.part01",
       "size": 19000000
     },
     {
-      "name": "dalil-1.4.2.apk.part02",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.2/dalil-1.4.2.apk.part02",
+      "name": "dalil-1.4.4.apk.part02",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.4/dalil-1.4.4.apk.part02",
       "size": 19000000
     },
     {
-      "name": "dalil-1.4.2.apk.part03",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.2/dalil-1.4.2.apk.part03",
+      "name": "dalil-1.4.4.apk.part03",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.4/dalil-1.4.4.apk.part03",
       "size": 19000000
     },
     {
-      "name": "dalil-1.4.2.apk.part04",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.2/dalil-1.4.2.apk.part04",
+      "name": "dalil-1.4.4.apk.part04",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.4/dalil-1.4.4.apk.part04",
       "size": 19000000
     },
     {
-      "name": "dalil-1.4.2.apk.part05",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.2/dalil-1.4.2.apk.part05",
+      "name": "dalil-1.4.4.apk.part05",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.4/dalil-1.4.4.apk.part05",
       "size": 19000000
     },
     {
-      "name": "dalil-1.4.2.apk.part06",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.2/dalil-1.4.2.apk.part06",
+      "name": "dalil-1.4.4.apk.part06",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.4/dalil-1.4.4.apk.part06",
       "size": 19000000
     },
     {
-      "name": "dalil-1.4.2.apk.part07",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.2/dalil-1.4.2.apk.part07",
+      "name": "dalil-1.4.4.apk.part07",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.4/dalil-1.4.4.apk.part07",
       "size": 19000000
     },
     {
-      "name": "dalil-1.4.2.apk.part08",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.2/dalil-1.4.2.apk.part08",
-      "size": 12029548
+      "name": "dalil-1.4.4.apk.part08",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.4/dalil-1.4.4.apk.part08",
+      "size": 12029804
     }
   ]
 }
