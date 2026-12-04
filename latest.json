@@ -1,36 +1,36 @@
 {
-  "tag_name": "v1.3.90",
-  "body": "57 مقطع تنبيه بصوت علجيبة محل القديمة، إصلاح الترحيب (الاسم كامل ثم التصفيق)، الموسيقى من شاشة الترحيب حتى أول سؤال.",
+  "tag_name": "v1.3.94",
+  "body": "صلاة على النبي نهار الجمعة بصيغ متنوعة، مواقيت الغد في وقتها بصوت جديد، إشعار أرشيف أئمة مصر بصوت جديد.",
   "assets": [
     {
-      "name": "dalil-1.3.90.apk.part00",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.90/dalil-1.3.90.apk.part00",
-      "size": 18107007
+      "name": "dalil-1.3.94.apk.part00",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.94/dalil-1.3.94.apk.part00",
+      "size": 18014976
     },
     {
-      "name": "dalil-1.3.90.apk.part01",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.90/dalil-1.3.90.apk.part01",
-      "size": 18107007
+      "name": "dalil-1.3.94.apk.part01",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.94/dalil-1.3.94.apk.part01",
+      "size": 18014976
     },
     {
-      "name": "dalil-1.3.90.apk.part02",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.90/dalil-1.3.90.apk.part02",
-      "size": 18107007
+      "name": "dalil-1.3.94.apk.part02",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.94/dalil-1.3.94.apk.part02",
+      "size": 18014976
     },
     {
-      "name": "dalil-1.3.90.apk.part03",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.90/dalil-1.3.90.apk.part03",
-      "size": 18107007
+      "name": "dalil-1.3.94.apk.part03",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.94/dalil-1.3.94.apk.part03",
+      "size": 18014976
     },
     {
-      "name": "dalil-1.3.90.apk.part04",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.90/dalil-1.3.90.apk.part04",
-      "size": 18107007
+      "name": "dalil-1.3.94.apk.part04",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.94/dalil-1.3.94.apk.part04",
+      "size": 18014976
     },
     {
-      "name": "dalil-1.3.90.apk.part05",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.90/dalil-1.3.90.apk.part05",
-      "size": 18107007
+      "name": "dalil-1.3.94.apk.part05",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.3.94/dalil-1.3.94.apk.part05",
+      "size": 18014977
     }
   ]
 }
