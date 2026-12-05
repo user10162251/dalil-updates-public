@@ -1,21 +1,21 @@
 {
-  "tag_name": "v1.4.31",
-  "body": "الإصدار 1.4.31 (288)\n• قاعدة الأثر في تحضير الخطبة والدرس: يُنسب الأثر صريحًا إلى قائله «عن سيدنا فلان رضي الله عنه أنه قال…» ويُذكر المصدر في آخر النص، ويشمل الصحابة والتابعين، ولا «قيل» ولا «ورد» بلا قائل.",
+  "tag_name": "v1.4.32",
+  "body": "١.٤.٣٢\n• فحص الأثر بعد إنشاء الدرس: لو فيه أثر بلا نسبة صريحة أو بلا مصدر، بيطلع تنبيه صوتي بعد ما الوثيقة تجهز، وبيتسجّل المواضع في سجل الإضافة.\n• الفحص بقى يمسك كمان الصيغ المبهمة: «قال بعض السلف»، «وورد عن بعض الناس»، «قيل»، «ذُكر»، «رُوي».",
   "assets": [
     {
-      "name": "dalil-1.4.31.apk.part00",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.31/dalil-1.4.31.apk.part00",
+      "name": "dalil-1.4.32.apk.part00",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.32/dalil-1.4.32.apk.part00",
       "size": 19000000
     },
     {
-      "name": "dalil-1.4.31.apk.part01",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.31/dalil-1.4.31.apk.part01",
+      "name": "dalil-1.4.32.apk.part01",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.32/dalil-1.4.32.apk.part01",
       "size": 19000000
     },
     {
-      "name": "dalil-1.4.31.apk.part02",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.31/dalil-1.4.31.apk.part02",
-      "size": 14377412
+      "name": "dalil-1.4.32.apk.part02",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.32/dalil-1.4.32.apk.part02",
+      "size": 14378008
     }
   ]
 }
