@@ -1,21 +1,21 @@
 {
-  "tag_name": "v1.4.29",
-  "body": "الإصدار 1.4.29 (286)\n• إصلاح عطل كان يمنع تحميل ملف الإضافة داخل NVDA، فصار السجل ودمج المستندات يعملان.\n• عند إنشاء السجل: المكان يؤخذ من آخر تحضير لهذا النشاط، وإن لم يكن معروفًا تسأل الإضافة «مكان الأداء» وتحفظ الجواب.\n• مخزن الأماكن واحد للتطبيق والإضافة، لا إعدادين.",
+  "tag_name": "v1.4.30",
+  "body": "الإصدار 1.4.30 (287)\n• إعداد جديد «توحيد سرعة الإشعارات»، مفعَّل افتراضيًّا، يوحّد سرعة مقاطع الصلاة على النبي عند التشغيل بمعامل لا يزيد عن ٢٥٪، دون تغيير ملفات التسجيل.",
   "assets": [
     {
-      "name": "dalil-1.4.29.apk.part00",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.29/dalil-1.4.29.apk.part00",
+      "name": "dalil-1.4.30.apk.part00",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.30/dalil-1.4.30.apk.part00",
       "size": 19000000
     },
     {
-      "name": "dalil-1.4.29.apk.part01",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.29/dalil-1.4.29.apk.part01",
+      "name": "dalil-1.4.30.apk.part01",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.30/dalil-1.4.30.apk.part01",
       "size": 19000000
     },
     {
-      "name": "dalil-1.4.29.apk.part02",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.29/dalil-1.4.29.apk.part02",
-      "size": 14376272
+      "name": "dalil-1.4.30.apk.part02",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.30/dalil-1.4.30.apk.part02",
+      "size": 14376656
     }
   ]
 }
