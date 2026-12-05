@@ -1,21 +1,21 @@
 {
-  "tag_name": "v1.4.30",
-  "body": "الإصدار 1.4.30 (287)\n• إعداد جديد «توحيد سرعة الإشعارات»، مفعَّل افتراضيًّا، يوحّد سرعة مقاطع الصلاة على النبي عند التشغيل بمعامل لا يزيد عن ٢٥٪، دون تغيير ملفات التسجيل.",
+  "tag_name": "v1.4.31",
+  "body": "الإصدار 1.4.31 (288)\n• قاعدة الأثر في تحضير الخطبة والدرس: يُنسب الأثر صريحًا إلى قائله «عن سيدنا فلان رضي الله عنه أنه قال…» ويُذكر المصدر في آخر النص، ويشمل الصحابة والتابعين، ولا «قيل» ولا «ورد» بلا قائل.",
   "assets": [
     {
-      "name": "dalil-1.4.30.apk.part00",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.30/dalil-1.4.30.apk.part00",
+      "name": "dalil-1.4.31.apk.part00",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.31/dalil-1.4.31.apk.part00",
       "size": 19000000
     },
     {
-      "name": "dalil-1.4.30.apk.part01",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.30/dalil-1.4.30.apk.part01",
+      "name": "dalil-1.4.31.apk.part01",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.31/dalil-1.4.31.apk.part01",
       "size": 19000000
     },
     {
-      "name": "dalil-1.4.30.apk.part02",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.30/dalil-1.4.30.apk.part02",
-      "size": 14376656
+      "name": "dalil-1.4.31.apk.part02",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.31/dalil-1.4.31.apk.part02",
+      "size": 14377412
     }
   ]
 }
