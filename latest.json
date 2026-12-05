@@ -1,21 +1,21 @@
 {
-  "tag_name": "v1.4.33",
-  "body": "١.٤.٣٣\n• شيلنا سؤالَي أول تشغيل («تم اكتشاف قارئ الشاشة» و«هل أنت من أصحاب البصيرة؟»). البرنامج بيتعرف على قارئ الشاشة لوحده وبيفعّل إعدادات أهل البصيرة بصمت، من غير أي نافذة ولا اختيار.",
+  "tag_name": "v1.4.43",
+  "body": "بسم الله. تحديث 1.4.43 من «دليل الإمام والخطيب».\n\nالجديد في هذه النسخة:\n1) «الْبُرْدَة» في أول خدمات الإمام في الإضافة: فهرس العشرة فصول، كل فصل بعدد أبياته، ثم الأبيات الزائدة.\n2) «التَّسَابِيع» في الخدمات: تسابيح كل فصل كاملة، مرقمة، ثم بيتها من البردة.\n3) النصوص نفسها الموجودة في التطبيق حرفًا بحرف.\n4) النافذة تعمل بالكيبورد مع قارئ الشاشة، وفيها نسخ النص المعروض.\n\nملف التطبيق: dalil-1.4.43.apk\nsha256: 7f1699a329627f5da5c0886c3b341e317d03e1bd9cf5d4ae90e509b2d5d452fa\n\nملف الإضافة: Dalil_Imam_Khatib_1.4.43.nvda-addon\nsha256: c23273590148cfdab06d2977fb1c8508d2b3316c239019343cd4fbd1842fee24\n\nوقد رُفع كل ملف مقسّمًا إلى ثلاثة أجزاء (part00 إلى part02)؛ تُجمع بـ cat ثم تُستخدم.",
   "assets": [
     {
-      "name": "dalil-1.4.33.apk.part00",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.33/dalil-1.4.33.apk.part00",
-      "size": 19000000
+      "name": "dalil-1.4.43.apk.part1",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.43/dalil-1.4.43.apk.part1",
+      "size": 17400000
     },
     {
-      "name": "dalil-1.4.33.apk.part01",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.33/dalil-1.4.33.apk.part01",
-      "size": 19000000
+      "name": "dalil-1.4.43.apk.part2",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.43/dalil-1.4.43.apk.part2",
+      "size": 17400000
     },
     {
-      "name": "dalil-1.4.33.apk.part02",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.33/dalil-1.4.33.apk.part02",
-      "size": 14377712
+      "name": "dalil-1.4.43.apk.part3",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.43/dalil-1.4.43.apk.part3",
+      "size": 17321264
     }
   ]
 }
