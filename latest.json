@@ -1,26 +1,26 @@
 {
-  "tag_name": "v1.4.51",
-  "body": "بحث الشاملة بقى موجود في الخواطر والقصص واللطائف، مش في التحضير بس.\nشاشات القصص والخواطر اتنظمت بأقسام واضحة، وكل حاجة كانت موجودة فضلت مكانها.\n«قصة في موضوع معيّن» و«خاطرة في موضوع معيّن»: تكتب الموضوع فتيجي القصص والخواطر الموثقة عن الموضوع، ولو مفيش يفتح بحث الشاملة عنه.\nنتائج الشاملة بقت تعرض الكتاب والجزء والصفحة، وفيها زر «أضف إلى التحضير».\nإصلاح الإشعارات الصامتة: الإشعار بقى على قناة مسموعة بأهمية عالية واهتزاز.\n«سيدنا» في الصلوات بقت بلا أي حركة على الدال.\nإشعار التحديث بقى مسموع بأهمية عالية واهتزاز، بعد ما كان بيوصل صامت.",
+  "tag_name": "v1.4.52",
+  "body": "قاعدة «سيد»: الدال تاخد حركة إعرابها في التطبيق والإضافة.\nالبحث في الشاملة بقى يرجّع نصوص حقيقية بالكتاب والجزء والصفحة بدل «لا يوجد»، ومعاه زر بحث في شاشة الخواطر.\nقوالب الدرس والخطبة: «الهدف المراد توصيله إلى جمهور المسجد»، وخطبة الوزارة هي الحاكمة لو اختلفت مع زاد الأئمة.\n«تسابيع» بالعين في كل النصوص.\n«التشكيل والتدقيق» بقى يشتغل من غير مفتاح.\nالمزامنة بين التطبيق والإضافة موجودة في البناء.\nأزرار التاريخ: الذهاب إلى أقرب جمعة، والعودة إلى تاريخ اليوم، وأقرب عيد.",
   "assets": [
     {
-      "name": "dalil-1.4.51.apk.part0",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.51/dalil-1.4.51.apk.part0",
+      "name": "dalil-1.4.52.apk.part1",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.52/dalil-1.4.52.apk.part1",
       "size": 19000000
     },
     {
-      "name": "dalil-1.4.51.apk.part1",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.51/dalil-1.4.51.apk.part1",
+      "name": "dalil-1.4.52.apk.part2",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.52/dalil-1.4.52.apk.part2",
       "size": 19000000
     },
     {
-      "name": "dalil-1.4.51.apk.part2",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.51/dalil-1.4.51.apk.part2",
+      "name": "dalil-1.4.52.apk.part3",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.52/dalil-1.4.52.apk.part3",
       "size": 19000000
     },
     {
-      "name": "dalil-1.4.51.apk.part3",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.51/dalil-1.4.51.apk.part3",
-      "size": 8872924
+      "name": "dalil-1.4.52.apk.part4",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.52/dalil-1.4.52.apk.part4",
+      "size": 8887016
     }
   ]
 }
