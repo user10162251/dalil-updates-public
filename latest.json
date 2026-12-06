@@ -1,21 +1,21 @@
 {
-  "tag_name": "v1.4.48",
-  "body": "1) نص تسابيع البردة الجديد كاملًا مع بيانات المصدر (١١ فصلًا، ١٦٨ تسبيعة، ٨٠٠ شطر تسبيع، ٣٣٦ بيت بردة)، ومصدر القسم ظاهر أعلى الفصل، ومفتاح إظهار المصدر تحت كل تسبيعة في الإعدادات (مقفول افتراضيًا).\n2) القصيدة المحمدية: نص متحقق ومشكول يدويًا كاملًا (١٦ بيتًا / ٣٢ شطرًا) مع مصدره.\n3) المعجم المشكول: ١٢٣٥ مدخلًا، والأسبقية للمعجم ثم نصوص الواجهة ثم المحرك.\n4) قاعدة لام التعريف في التشكيل (سكون لام التعريف قبل الهمزة).\n5) الإشعارات: إصلاح التكرار (ليلة الجمعة ٣ إشعارات بدل ١٠-١٢، وبعد الصلاة مرة واحدة، والتواتر كل ساعة)، وإصلاح معرّف مكرر كان بيضيّع تذكيرًا، وإصلاح AlarmReceiver، وإصلاح إعادة تنبيه إشعارات المحادثة، وتوحيد ملخص اليوم وإشعار الغد في إشعار واحد الساعة ١٠، وعنوان «مقال جديد» بقى يبان منه بابه.\n6) صوت الإشعارات بقى يتبع إعداد المستخدم: الإشعارات على قناة الإشعارات، والوسائط على قناة الوسائط، ونغمات التحديث كمان.\n7) رجوع رنّة القبلة عند الاتجاه الصحيح.\n8) «تسابيع» بالعين في التطبيق والإضافة.\nsha256: fbd4a642c20ae695a2a2aabbcb180950a8a1bf5568c5fce3ea81e56c0e21367f",
+  "tag_name": "v1.4.49",
+  "body": "1) المزامنة عبر الإنترنت: زر «المزامنة عبر الإنترنت» في شاشة المزامنة، كود مزاوجة من ٨ أرقام، ومزامنة بين التطبيق والإضافة مشفّرة.\n2) تصحيح أواخر أشطار تسابيع البردة: ١٥ حركة في آخر الكلمة، دون تغيير أي حرف.\n3) تشكيل نصوص الواجهة الجديدة: القصيدة المحمدية، ورسائل الاستيراد، وإظهار مصادر التسابيع.\n4) إصلاح قراءة آخر حزمة مزامنة سليمة.\nsha256: b55f8231651e44b3863823d87a645dd1395b5dee34f408019c1b45cbffa8ff7a",
   "assets": [
     {
-      "name": "dalil-1.4.48.apk.part1",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.48/dalil-1.4.48.apk.part1",
-      "size": 17462267
+      "name": "dalil-1.4.49.apk.part1",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.49/dalil-1.4.49.apk.part1",
+      "size": 17467702
     },
     {
-      "name": "dalil-1.4.48.apk.part2",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.48/dalil-1.4.48.apk.part2",
-      "size": 17462267
+      "name": "dalil-1.4.49.apk.part2",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.49/dalil-1.4.49.apk.part2",
+      "size": 17467702
     },
     {
-      "name": "dalil-1.4.48.apk.part3",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.48/dalil-1.4.48.apk.part3",
-      "size": 17462267
+      "name": "dalil-1.4.49.apk.part3",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.49/dalil-1.4.49.apk.part3",
+      "size": 17467701
     }
   ]
 }
