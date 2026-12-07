@@ -1,26 +1,26 @@
 {
-  "tag_name": "v1.4.54",
-  "body": "التشكيل الموسع: قاموس تشكيل مبني على المصحف وأبيات البردة المشكولة داخل التطبيق، فالكلمة المعروفة تاخد تشكيلها الصحيح من المصدر بدل تخمين المحرك.\nشريط سرعة الصوت: بيتحرك بخطوات خمسة في المية، وزرار «أسرع» و«أبطأ» كل ضغطة واحد في المية، وقارئ الشاشة بيعلن النسبة بعد كل ضغطة.",
+  "tag_name": "v1.4.55",
+  "body": "بند المصحف الشريف في خدمات الإمام، تنقّل كامل بأول الوحدة والرجوع لنفس الموضع، أرقام وعلامات عربية منطوقة، ست شاشات دليل جديدة، وربط المكتبة الشاملة بالتطبيق (الموضع والجزء والصفحة، التشكيل الآلي بوسم، أضف إلى التحضير، فلتر الكتب المعتمدة، شاشة التحقق من الأحاديث والآثار، أقوال الصالحين).",
   "assets": [
     {
-      "name": "dalil-1.4.54.apk.part1",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.54/dalil-1.4.54.apk.part1",
-      "size": 17251329
+      "name": "dalil-1.4.55.apk.part00",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.55/dalil-1.4.55.apk.part00",
+      "size": 17253684
     },
     {
-      "name": "dalil-1.4.54.apk.part2",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.54/dalil-1.4.54.apk.part2",
-      "size": 17251329
+      "name": "dalil-1.4.55.apk.part01",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.55/dalil-1.4.55.apk.part01",
+      "size": 17253684
     },
     {
-      "name": "dalil-1.4.54.apk.part3",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.54/dalil-1.4.54.apk.part3",
-      "size": 17251329
+      "name": "dalil-1.4.55.apk.part02",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.55/dalil-1.4.55.apk.part02",
+      "size": 17253684
     },
     {
-      "name": "dalil-1.4.54.apk.part4",
-      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.54/dalil-1.4.54.apk.part4",
-      "size": 17251330
+      "name": "dalil-1.4.55.apk.part03",
+      "browser_download_url": "https://github.com/user10162251/dalil-updates-public/releases/download/v1.4.55/dalil-1.4.55.apk.part03",
+      "size": 17253685
     }
   ]
 }
